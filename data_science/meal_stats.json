@@ -1,0 +1,35 @@
+{
+  "popularity": [
+    { "name": "Rajasthani", "value": 120 },
+    { "name": "South Indian", "value": 150 },
+    { "name": "Punjabi", "value": 130 },
+    { "name": "Gujarati", "value": 80 },
+    { "name": "Bengali", "value": 70 },
+    { "name": "Maharashtrian", "value": 90 },
+    { "name": "Kashmiri", "value": 40 },
+    { "name": "Goan", "value": 30 },
+    { "name": "Assamese", "value": 20 },
+    { "name": "Tamil", "value": 50 },
+    { "name": "Kerala", "value": 45 }
+  ],
+  "ratings": [
+    { "name": "Rajasthani", "rating": 4.8 },
+    { "name": "South Indian", "rating": 4.9 },
+    { "name": "Punjabi", "rating": 4.7 },
+    { "name": "Gujarati", "rating": 4.5 },
+    { "name": "Bengali", "rating": 4.6 }
+  ],
+  "calories": [
+    { "range": "300-400", "count": 50 },
+    { "range": "400-500", "count": 120 },
+    { "range": "500-600", "count": 180 },
+    { "range": "600-700", "count": 90 },
+    { "range": "700-800", "count": 60 }
+  ],
+  "summary": {
+    "total_orders": 500,
+    "avg_calories": 524.5,
+    "avg_rating": 4.7,
+    "most_popular_region": "South Indian"
+  }
+}

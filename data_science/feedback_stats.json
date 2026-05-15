@@ -1,0 +1,21 @@
+{
+  "sentiment": [
+    { "name": "Positive", "value": 65 },
+    { "name": "Negative", "value": 25 },
+    { "name": "Neutral", "value": 10 }
+  ],
+  "issues": [
+    { "name": "Too Spicy", "value": 12 },
+    { "name": "Late Delivery", "value": 8 },
+    { "name": "Cold Food", "value": 5 },
+    { "name": "Small Portions", "value": 7 },
+    { "name": "Too Salty", "value": 4 }
+  ],
+  "recent_feedback": [
+    { "content": "The Rajasthani Thali was amazing! Perfectly spiced.", "sentiment": "Positive" },
+    { "content": "Delivery was late by 30 minutes. Food was cold.", "sentiment": "Negative" },
+    { "content": "Love the healthy options and detailed calorie counts.", "sentiment": "Positive" },
+    { "content": "The meal was way too spicy. My mouth is on fire!", "sentiment": "Negative" },
+    { "content": "Authentic taste, but I wish the portions were larger.", "sentiment": "Neutral" }
+  ]
+}
